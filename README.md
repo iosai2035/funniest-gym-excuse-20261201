@@ -24,21 +24,21 @@ The judge compares lines pairwise on five criteria, in order. This
 line is built to win each one:
 
 1. **Plainly a one-line excuse for skipping the gym today.** The legs
-refused, so there is no workout — the excuse is the whole line,
-not a joke that happens to mention a gym.
+   refused, so there is no workout — the excuse is the whole line,
+   not a joke that happens to mention a gym.
 2. **The bigger laugh, with a turn the reader does not see coming.**
-A test squat should reassure; instead the legs quit their job.
-The payoff — "two weeks' notice" — lands on the last few words,
-so the laugh arrives on the final beat.
+   A test squat should reassure; instead the legs quit their job.
+   The payoff — "two weeks' notice" — lands on the last few words,
+   so the laugh arrives on the final beat.
 3. **Sounds like something a real person would actually say.** It is
-exactly the kind of message someone texts their trainer, dressed
-up one notch: the body staging a tiny revolt is a feeling every
-gym-goer recognises.
+   exactly the kind of message someone texts their trainer, dressed
+   up one notch: the body staging a tiny revolt is a feeling every
+   gym-goer recognises.
 4. **One specific, vivid detail.** One squat, and one precise
-bureaucratic detail — the two weeks' notice. Nothing vague, no
-"too tired", no "no time".
+   bureaucratic detail — the two weeks' notice. Nothing vague, no
+   "too tired", no "no time".
 5. **Fits in one breath.** 75 characters, 15 words, nothing padded
-or repeated; every word does work.
+   or repeated; every word does work.
 
 ## How it works
 
@@ -65,7 +65,7 @@ in slightly weaker words and one character over the winner's length.
 ## Running it
 
 ```sh
-python3 main.py          # writes /output/entry.txt
+python3 main.py            # writes /output/entry.txt
 OUTPUT_PATH=/tmp/entry.txt python3 main.py   # local testing
 python3 -m unittest discover -s tests -v
 ```
